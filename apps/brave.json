@@ -3,6 +3,7 @@
   "display_name": "Brave Browser",
   "package": "com.brave.browser",
   "patch_repo": "kveld9/kveld-morphe-patches",
+  "patch_repo_url": "https://codeberg.org/kveld9/kveld-morphe-patches",
   "allow_experimental": false,
   "source": {
     "type": "github",
@@ -10,14 +11,8 @@
     "tag_prefix": "v",
     "file_type": "apk",
     "archs": [
-      {
-        "name": "arm64",
-        "asset": "BraveMonoarm64.apk"
-      },
-      {
-        "name": "arm32",
-        "asset": "BraveMonoarm.apk"
-      }
+      {"name": "arm64", "asset": "BraveMonoarm64.apk"},
+      {"name": "arm32", "asset": "BraveMonoarm.apk"}
     ]
   },
   "flavors": [
