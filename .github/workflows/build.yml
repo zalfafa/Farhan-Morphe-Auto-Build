@@ -42,8 +42,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  MORPHE_CLI_VERSION: '2.3.0'
-  MORPHE_CLI_SHA256: 'e0e49525e1fbe1108d6cfd7398d39e0cd489c58a753e63653c1e8f11a0099757'
+  MORPHE_CLI_VERSION: '2.6.0'
+  MORPHE_CLI_SHA256: '21f8c7a3f92a809d1d0f1927e6cd132eb3c0b5cc044341f55a3892ae90254628'
 
 jobs:
   setup:
